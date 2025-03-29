@@ -7,7 +7,7 @@ Old Online-Plugins (links are irrelevant)
 		<tr>
 			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Simple-Blog-3.06"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/x_Addons/screenshots/7/17/thumb_blog_wht.gif" width="100" /></a></td>
 			<td class="nowrap"><b>Simple Blog</b><br />
-			<a data-cmd="remote" href="https://github.com/gtbu/Online-Plugins/17">Details</a> | <a href="localhost/Addons?cmd=RemoteInstall&amp;name=Simple%20Blog&amp;type=plugin&amp;id=17" title="Jetzt installieren">Jetzt installieren</a></td>
+			<a data-cmd="remote" href="https://github.com/gtbu/Simple-Blog-3.06">Details</a> | <a href="localhost/Addons?cmd=RemoteInstall&amp;name=Simple%20Blog&amp;type=plugin&amp;id=17" title="Jetzt installieren">Jetzt installieren</a></td>
 			<td>3.0.4</td>
 			<td class="nowrap">25,426 Downloads<br />
 			<span class="addon_rating" title="97%"><span style="width:78px"></span><span style="background-position:2px -16px;width:2px"></span></span><br />
