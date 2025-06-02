@@ -17,7 +17,7 @@ Old Online-Plugins (links are irrelevant)
 		<tr>
 			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Plugins/125"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/imgs/screenshot.gif" width="100" /></a></td>
 			<td class="nowrap"><b>Anti Spam Math</b><br />
-			<a data-cmd="remote" href="https://github.com/gtbu/Online-Plugins/125">Details</a> | <a href="localhost/Addons?cmd=RemoteInstall&amp;name=Anti%20Spam%20Math&amp;type=plugin&amp;id=125" title="Jetzt aktualisieren">Jetzt aktualisieren</a></td>
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Plugins/125">Details</a> | <a href="./Addons?cmd=RemoteInstall&amp;name=Anti%20Spam%20Math&amp;type=plugin&amp;id=125" title="Jetzt aktualisieren">Jetzt aktualisieren</a></td>
 			<td>1.2</td>
 			<td class="nowrap">4,428 Downloads<br />
 			<span class="addon_rating" title="96%"><span style="width:77px"></span><span style="background-position:3px -16px;width:3px"></span></span><br />
