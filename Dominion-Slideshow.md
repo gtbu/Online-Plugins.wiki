@@ -1,0 +1,1 @@
+Simple slideshow using jQuery Cycle Plugin
