@@ -1553,28 +1553,7 @@ List of old Online-Plugins (links are irrelevant, some have been removed)
           <br /> 0 ratings
         </td>
         <td>Adds a next / prev link at bottom of page if page has child pages</td>
-      </tr>
-      <tr>
-        <td>
-          <a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Plugins/94">
-            <img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/x_Addons/screenshots/4/94/thumb_01.JPG" width="100" />
-          </a>
-        </td>
-        <td class="nowrap">
-          <b>PHP-Box</b>
-          <br />
-          <a data-cmd="remote" href="https://github.com/gtbu/Online-Plugins/94">Details</a> | <a href="localhost/Addons?cmd=RemoteInstall&amp;name=PHP-Box&amp;type=plugin&amp;id=94" title="Jetzt installieren">Jetzt installieren</a>
-        </td>
-        <td>0.3</td>
-        <td class="nowrap">2,760 Downloads <br />
-          <span class="addon_rating" title="0%">
-            <span style="width:0px"></span>
-            <span style="background-position:80px -16px;width:80px"></span>
-          </span>
-          <br /> 0 ratings
-        </td>
-        <td>Run own PHP-Script on gpEasy</td>
-      </tr>
+      </tr>      
       <tr>
         <td>
           <a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Plugins/132">
