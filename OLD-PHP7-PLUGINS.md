@@ -31,7 +31,7 @@ List of old Online-Plugins (links are irrelevant, some have been removed)
           </a>
         </td>
         <td class="nowrap">
-          <b>Anti Spam Math</b>
+          <b>Anti Spam Math</b>- now under "Available Plugins" in the CMS
           <br />
           <a data-cmd="remote" href="https://github.com/gtbu/Online-Plugins/125">Details</a> | <a href="localhost/Addons?cmd=RemoteInstall&amp;name=Anti%20Spam%20Math&amp;type=plugin&amp;id=125" title="Jetzt aktualisieren">Jetzt aktualisieren</a>
         </td>
