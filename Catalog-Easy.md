@@ -1,0 +1,1 @@
+Organize your child pages, and create some kind of catalog or portfolio with pagination, sorting and navigation.
