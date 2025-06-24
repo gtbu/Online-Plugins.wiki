@@ -1,6 +1,6 @@
 Jscalendar is a older gadget which just adds a date-field to the place where the call :  gpOutput::GetAllGadgets();  is in the template. 
 
-At the moment gpOutput::GetGadget('jscalendar'); and gpOutput::Get('Gadget','jscalendar'); have no effect - code needs rewriting because users may use several other gadgets parallel.
+*** Instead better use : gpOutput::GetGadget('jsCalendar'); or gpOutput::Get('Gadget','jsCalendar'); 
 
 After installation the user with admin-rights can adjust some parameters and modify the css.
 
