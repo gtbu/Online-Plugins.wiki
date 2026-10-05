@@ -17,3 +17,4 @@ The generated code is
 <div id="clock" style="display: block;">12:54:37</div>
 </div>
 ```
+**In the style.css of the addon you can modify the frame and more.**
